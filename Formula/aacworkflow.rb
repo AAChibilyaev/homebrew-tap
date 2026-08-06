@@ -5,21 +5,21 @@
 class Aacworkflow < Formula
   desc "AACWorkflow CLI — local agent runtime and management tool for the AACWorkflow platform"
   homepage "https://github.com/AAChibilyaev/aacworkflow-ai"
-  version "0.1.12"
+  version "0.1.15"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.12/aacworkflow-cli-0.1.12-darwin-amd64.tar.gz"
-      sha256 "7ced5cc9109a07bf112653ba341ce2d3bdc6b36252fcbcfe750095514c406556"
+      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.15/aacworkflow-cli-0.1.15-darwin-amd64.tar.gz"
+      sha256 "edffa322cacb9977f70c3d894538aed04b3fc4368cb5d84efd6fa18b38e68b4e"
 
       define_method(:install) do
         bin.install "aacworkflow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.12/aacworkflow-cli-0.1.12-darwin-arm64.tar.gz"
-      sha256 "64c77212d888ede44bfff8e11b680a87cad507bc9d6445f02fee57c4692f9723"
+      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.15/aacworkflow-cli-0.1.15-darwin-arm64.tar.gz"
+      sha256 "74a5d5619b4a73f2c22c57577f9692be636419ec69db0ba65174a649e559c4fe"
 
       define_method(:install) do
         bin.install "aacworkflow"
@@ -29,15 +29,15 @@ class Aacworkflow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.12/aacworkflow-cli-0.1.12-linux-amd64.tar.gz"
-      sha256 "14cde1c1084b3c74503b3bc6f4daf9650d5c13a914388fb82ee9530e2af7311d"
+      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.15/aacworkflow-cli-0.1.15-linux-amd64.tar.gz"
+      sha256 "6000d565794c0af877c63daa097775a0ea78bc054cfc8ded161a2db3e3d9f502"
       define_method(:install) do
         bin.install "aacworkflow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.12/aacworkflow-cli-0.1.12-linux-arm64.tar.gz"
-      sha256 "efeb5dd6edc7a964dffcd5f934f7bcc1776fe56ec2826c2859afa641f1080d1c"
+      url "https://github.com/AAChibilyaev/aacworkflow-ai/releases/download/v0.1.15/aacworkflow-cli-0.1.15-linux-arm64.tar.gz"
+      sha256 "d139cce71f41ac02e21dccae147ef52da9141d9ec7f23cbe2a5e967a55a32709"
       define_method(:install) do
         bin.install "aacworkflow"
       end
